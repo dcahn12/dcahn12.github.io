@@ -332,9 +332,11 @@ ul, ol {
   }
 
   /* Preprint mobile size */
-  .teaser-p1 { width: 350px; }  /* SCALE */
+  .teaser-p1 { width: 350px; }  /* VSAS */
 
   /* Individual mobile sizes - adjust width values as needed */
+  .teaser-11 { width: 300px; }  /* QueEn */
+  .teaser-10 { width: 350px; }  /* RTSGameBench */
   .teaser-1 { width: 370px; }  /* BINDER */
   .teaser-2 { width: 500px; }  /* LWE */
   .teaser-3 { width: 350px; }  /* VECToR */
